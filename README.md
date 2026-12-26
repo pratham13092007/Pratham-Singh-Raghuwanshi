@@ -35,7 +35,7 @@ software engineering and artificial intelligence.
 - JavaScript
 
 ### Web Development
-- https://img.shields.io/badge/-HTML
+- HTML
 - CSS
 - Node.js
 - Express.js

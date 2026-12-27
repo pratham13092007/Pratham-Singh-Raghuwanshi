@@ -33,6 +33,8 @@ software engineering and artificial intelligence.
 - C
 - C++
 - JavaScript
+- python
+  
 
 ### Web Development
 - HTML
@@ -46,7 +48,7 @@ software engineering and artificial intelligence.
 - Git
 - GitHub
 - VS Code
-
+- powerBi
 
 ## Current Focus
 
